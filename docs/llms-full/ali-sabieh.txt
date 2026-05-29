@@ -1,0 +1,24 @@
+# Ali Sabieh — Djibouti Administrative Divisions
+
+> 3 districts
+> Code: DJ05
+> Coordinates: 11.228, 42.898
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Ali Adde
+
+Code: DJ0511, Coordinates: 11.234, 42.927
+
+
+### Ali Sabieh
+
+Code: DJ0512, Coordinates: 11.234, 42.927
+
+
+### Holhol
+
+Code: DJ0513, Coordinates: 11.228, 42.898
+
+

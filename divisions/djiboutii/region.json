@@ -1,0 +1,29 @@
+{
+  "id": "DJ04",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "مدينة جيبوتي",
+    "en": "Djiboutii",
+    "slug": "djiboutii"
+  },
+  "code": {
+    "id": "DJ04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.565",
+    "lon": "43.037"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DJ0111",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Adailou",
+    "en": "Adailou",
+    "slug": "adailou"
+  },
+  "code": {
+    "id": "DJ0111",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ01",
+    "level": 1,
+    "name": {
+      "local": "إقليم أوبوخ",
+      "en": "Obock",
+      "slug": "obock"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.273",
+    "lon": "43.046"
+  },
+  "metadata": {},
+  "source": {}
+}

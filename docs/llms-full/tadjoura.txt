@@ -1,0 +1,39 @@
+# Tadjoura — Djibouti Administrative Divisions
+
+> 6 districts
+> Code: DJ02
+> Coordinates: 12.035, 42.53
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Balho
+
+Code: DJ0211, Coordinates: 11.898, 42.315
+
+
+### Dorra
+
+Code: DJ0212, Coordinates: 12.202, 42.465
+
+
+### Lac &#39;Assal
+
+Code: DJ0213, Coordinates: 12.035, 42.53
+
+
+### Mousa Ali
+
+Code: DJ0214, Coordinates: 12.035, 42.53
+
+
+### Randa
+
+Code: DJ0215, Coordinates: 12.023, 42.7
+
+
+### Tadjoura
+
+Code: DJ0216, Coordinates: 11.778, 42.766
+
+

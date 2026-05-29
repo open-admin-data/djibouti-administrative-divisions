@@ -1,0 +1,29 @@
+{
+  "id": "DJ06",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "إقليم عرتا",
+    "en": "Arta",
+    "slug": "arta"
+  },
+  "code": {
+    "id": "DJ06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.46",
+    "lon": "42.803"
+  },
+  "metadata": {},
+  "source": {}
+}

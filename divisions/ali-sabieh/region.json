@@ -1,0 +1,29 @@
+{
+  "id": "DJ05",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "إقليم على صبيح",
+    "en": "Ali Sabieh",
+    "slug": "ali-sabieh"
+  },
+  "code": {
+    "id": "DJ05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.228",
+    "lon": "42.898"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,14 @@
+# Djiboutii — Djibouti Administrative Divisions
+
+> 1 districts
+> Code: DJ04
+> Coordinates: 11.565, 43.037
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Djiboutii
+
+Code: DJ0411, Coordinates: 11.493, 43.005
+
+

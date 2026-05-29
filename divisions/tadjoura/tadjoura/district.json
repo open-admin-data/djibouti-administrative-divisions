@@ -1,0 +1,45 @@
+{
+  "id": "DJ0216",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tadjoura",
+    "en": "Tadjoura",
+    "slug": "tadjoura"
+  },
+  "code": {
+    "id": "DJ0216",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ02",
+    "level": 1,
+    "name": {
+      "local": "إقليم تاجورة‎",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.778",
+    "lon": "42.766"
+  },
+  "metadata": {},
+  "source": {}
+}

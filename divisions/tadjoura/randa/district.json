@@ -1,0 +1,45 @@
+{
+  "id": "DJ0215",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Randa",
+    "en": "Randa",
+    "slug": "randa"
+  },
+  "code": {
+    "id": "DJ0215",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ02",
+    "level": 1,
+    "name": {
+      "local": "إقليم تاجورة‎",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.023",
+    "lon": "42.7"
+  },
+  "metadata": {},
+  "source": {}
+}

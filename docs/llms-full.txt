@@ -1,0 +1,23 @@
+# Djibouti Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-Region Data Files
+
+- [Obock](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/obock.txt) — 5 districts
+- [Tadjoura](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/tadjoura.txt) — 6 districts
+- [Dikhil](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/dikhil.txt) — 4 districts
+- [Djiboutii](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/djiboutii.txt) — 1 districts
+- [Ali Sabieh](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/ali-sabieh.txt) — 3 districts
+- [Arta](https://github.com/open-admin-data/djibouti-administrative-divisions/blob/main/docs/llms-full/arta.txt) — 1 districts
+
+## Summary
+
+| Region | Districts | 
+|---|---|
+| Obock | 5 | 
+| Tadjoura | 6 | 
+| Dikhil | 4 | 
+| Djiboutii | 1 | 
+| Ali Sabieh | 3 | 
+| Arta | 1 | 

@@ -1,0 +1,29 @@
+{
+  "id": "DJ01",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "إقليم أوبوخ",
+    "en": "Obock",
+    "slug": "obock"
+  },
+  "code": {
+    "id": "DJ01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.273",
+    "lon": "43.046"
+  },
+  "metadata": {},
+  "source": {}
+}

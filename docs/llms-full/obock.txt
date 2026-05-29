@@ -1,0 +1,34 @@
+# Obock — Djibouti Administrative Divisions
+
+> 5 districts
+> Code: DJ01
+> Coordinates: 12.273, 43.046
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Adailou
+
+Code: DJ0111, Coordinates: 12.273, 43.046
+
+
+### Dadda&#39;to
+
+Code: DJ0112, Coordinates: 12.273, 43.046
+
+
+### Khôr &#39;Angar
+
+Code: DJ0113, Coordinates: 12.273, 43.046
+
+
+### Moulhoule
+
+Code: DJ0114, Coordinates: 12.273, 43.046
+
+
+### Obock
+
+Code: DJ0115, Coordinates: 12.173, 43.114
+
+

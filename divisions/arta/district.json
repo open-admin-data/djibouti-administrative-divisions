@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DJ0611",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arta",
+      "en": "Arta",
+      "slug": "arta"
+    },
+    "code": {
+      "id": "DJ0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ06",
+      "level": 1,
+      "name": {
+        "local": "إقليم عرتا",
+        "en": "Arta",
+        "slug": "arta"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ06",
+        "level": 1,
+        "name": {
+          "local": "إقليم عرتا",
+          "en": "Arta",
+          "slug": "arta"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.46",
+      "lon": "42.803"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

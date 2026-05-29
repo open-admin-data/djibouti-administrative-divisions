@@ -1,0 +1,29 @@
+# Dikhil — Djibouti Administrative Divisions
+
+> 4 districts
+> Code: DJ03
+> Coordinates: 11.405, 42.228
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### As Eyla
+
+Code: DJ0311, Coordinates: 11.095, 42.058
+
+
+### Dikhil
+
+Code: DJ0312, Coordinates: 11.405, 42.228
+
+
+### Galafi
+
+Code: DJ0313, Coordinates: 11.405, 42.228
+
+
+### Yuboki
+
+Code: DJ0314, Coordinates: 11.405, 42.228
+
+

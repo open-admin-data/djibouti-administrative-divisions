@@ -1,0 +1,326 @@
+[
+  {
+    "id": "DJ01",
+    "name": {
+      "local": "إقليم أوبوخ",
+      "en": "Obock",
+      "slug": "obock"
+    },
+    "code": {
+      "id": "DJ01",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0111",
+        "name": {
+          "local": "Adailou",
+          "en": "Adailou",
+          "slug": "adailou"
+        },
+        "code": {
+          "id": "DJ0111",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0112",
+        "name": {
+          "local": "Dadda'to",
+          "en": "Dadda'to",
+          "slug": "daddato"
+        },
+        "code": {
+          "id": "DJ0112",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0113",
+        "name": {
+          "local": "Khôr 'Angar",
+          "en": "Khôr 'Angar",
+          "slug": "khr-angar"
+        },
+        "code": {
+          "id": "DJ0113",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0114",
+        "name": {
+          "local": "Moulhoule",
+          "en": "Moulhoule",
+          "slug": "moulhoule"
+        },
+        "code": {
+          "id": "DJ0114",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0115",
+        "name": {
+          "local": "Obock",
+          "en": "Obock",
+          "slug": "obock"
+        },
+        "code": {
+          "id": "DJ0115",
+          "iso": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "DJ02",
+    "name": {
+      "local": "إقليم تاجورة‎",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    },
+    "code": {
+      "id": "DJ02",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0211",
+        "name": {
+          "local": "Balho",
+          "en": "Balho",
+          "slug": "balho"
+        },
+        "code": {
+          "id": "DJ0211",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0212",
+        "name": {
+          "local": "Dorra",
+          "en": "Dorra",
+          "slug": "dorra"
+        },
+        "code": {
+          "id": "DJ0212",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0213",
+        "name": {
+          "local": "Lac 'Assal",
+          "en": "Lac 'Assal",
+          "slug": "lac-assal"
+        },
+        "code": {
+          "id": "DJ0213",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0214",
+        "name": {
+          "local": "Mousa Ali",
+          "en": "Mousa Ali",
+          "slug": "mousa-ali"
+        },
+        "code": {
+          "id": "DJ0214",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0215",
+        "name": {
+          "local": "Randa",
+          "en": "Randa",
+          "slug": "randa"
+        },
+        "code": {
+          "id": "DJ0215",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0216",
+        "name": {
+          "local": "Tadjoura",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        },
+        "code": {
+          "id": "DJ0216",
+          "iso": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "DJ03",
+    "name": {
+      "local": "إقليم دخيل",
+      "en": "Dikhil",
+      "slug": "dikhil"
+    },
+    "code": {
+      "id": "DJ03",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0311",
+        "name": {
+          "local": "As Eyla",
+          "en": "As Eyla",
+          "slug": "as-eyla"
+        },
+        "code": {
+          "id": "DJ0311",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0312",
+        "name": {
+          "local": "Dikhil",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        },
+        "code": {
+          "id": "DJ0312",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0313",
+        "name": {
+          "local": "Galafi",
+          "en": "Galafi",
+          "slug": "galafi"
+        },
+        "code": {
+          "id": "DJ0313",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0314",
+        "name": {
+          "local": "Yuboki",
+          "en": "Yuboki",
+          "slug": "yuboki"
+        },
+        "code": {
+          "id": "DJ0314",
+          "iso": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "DJ04",
+    "name": {
+      "local": "مدينة جيبوتي",
+      "en": "Djiboutii",
+      "slug": "djiboutii"
+    },
+    "code": {
+      "id": "DJ04",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0411",
+        "name": {
+          "local": "Djiboutii",
+          "en": "Djiboutii",
+          "slug": "djiboutii"
+        },
+        "code": {
+          "id": "DJ0411",
+          "iso": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "DJ05",
+    "name": {
+      "local": "إقليم على صبيح",
+      "en": "Ali Sabieh",
+      "slug": "ali-sabieh"
+    },
+    "code": {
+      "id": "DJ05",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0511",
+        "name": {
+          "local": "Ali Adde",
+          "en": "Ali Adde",
+          "slug": "ali-adde"
+        },
+        "code": {
+          "id": "DJ0511",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0512",
+        "name": {
+          "local": "Ali Sabieh",
+          "en": "Ali Sabieh",
+          "slug": "ali-sabieh"
+        },
+        "code": {
+          "id": "DJ0512",
+          "iso": null
+        }
+      },
+      {
+        "id": "DJ0513",
+        "name": {
+          "local": "Holhol",
+          "en": "Holhol",
+          "slug": "holhol"
+        },
+        "code": {
+          "id": "DJ0513",
+          "iso": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "DJ06",
+    "name": {
+      "local": "إقليم عرتا",
+      "en": "Arta",
+      "slug": "arta"
+    },
+    "code": {
+      "id": "DJ06",
+      "iso": null
+    },
+    "district": [
+      {
+        "id": "DJ0611",
+        "name": {
+          "local": "Arta",
+          "en": "Arta",
+          "slug": "arta"
+        },
+        "code": {
+          "id": "DJ0611",
+          "iso": null
+        }
+      }
+    ]
+  }
+]

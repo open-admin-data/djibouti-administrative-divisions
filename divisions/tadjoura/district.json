@@ -1,0 +1,272 @@
+[
+  {
+    "id": "DJ0211",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balho",
+      "en": "Balho",
+      "slug": "balho"
+    },
+    "code": {
+      "id": "DJ0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.898",
+      "lon": "42.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0212",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dorra",
+      "en": "Dorra",
+      "slug": "dorra"
+    },
+    "code": {
+      "id": "DJ0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.202",
+      "lon": "42.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0213",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lac 'Assal",
+      "en": "Lac 'Assal",
+      "slug": "lac-assal"
+    },
+    "code": {
+      "id": "DJ0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.035",
+      "lon": "42.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0214",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mousa Ali",
+      "en": "Mousa Ali",
+      "slug": "mousa-ali"
+    },
+    "code": {
+      "id": "DJ0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.035",
+      "lon": "42.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0215",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Randa",
+      "en": "Randa",
+      "slug": "randa"
+    },
+    "code": {
+      "id": "DJ0215",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.023",
+      "lon": "42.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0216",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tadjoura",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    },
+    "code": {
+      "id": "DJ0216",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.778",
+      "lon": "42.766"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

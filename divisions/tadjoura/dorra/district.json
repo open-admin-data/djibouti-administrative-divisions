@@ -1,0 +1,45 @@
+{
+  "id": "DJ0212",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dorra",
+    "en": "Dorra",
+    "slug": "dorra"
+  },
+  "code": {
+    "id": "DJ0212",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ02",
+    "level": 1,
+    "name": {
+      "local": "إقليم تاجورة‎",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.202",
+    "lon": "42.465"
+  },
+  "metadata": {},
+  "source": {}
+}

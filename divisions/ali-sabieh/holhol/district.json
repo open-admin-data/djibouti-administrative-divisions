@@ -1,0 +1,45 @@
+{
+  "id": "DJ0513",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Holhol",
+    "en": "Holhol",
+    "slug": "holhol"
+  },
+  "code": {
+    "id": "DJ0513",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ05",
+    "level": 1,
+    "name": {
+      "local": "إقليم على صبيح",
+      "en": "Ali Sabieh",
+      "slug": "ali-sabieh"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ05",
+      "level": 1,
+      "name": {
+        "local": "إقليم على صبيح",
+        "en": "Ali Sabieh",
+        "slug": "ali-sabieh"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.228",
+    "lon": "42.898"
+  },
+  "metadata": {},
+  "source": {}
+}

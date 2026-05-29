@@ -1,0 +1,29 @@
+{
+  "id": "DJ03",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "إقليم دخيل",
+    "en": "Dikhil",
+    "slug": "dikhil"
+  },
+  "code": {
+    "id": "DJ03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.405",
+    "lon": "42.228"
+  },
+  "metadata": {},
+  "source": {}
+}

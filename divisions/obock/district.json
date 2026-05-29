@@ -1,0 +1,227 @@
+[
+  {
+    "id": "DJ0111",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Adailou",
+      "en": "Adailou",
+      "slug": "adailou"
+    },
+    "code": {
+      "id": "DJ0111",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0112",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dadda'to",
+      "en": "Dadda'to",
+      "slug": "daddato"
+    },
+    "code": {
+      "id": "DJ0112",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0113",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khôr 'Angar",
+      "en": "Khôr 'Angar",
+      "slug": "khr-angar"
+    },
+    "code": {
+      "id": "DJ0113",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0114",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moulhoule",
+      "en": "Moulhoule",
+      "slug": "moulhoule"
+    },
+    "code": {
+      "id": "DJ0114",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0115",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obock",
+      "en": "Obock",
+      "slug": "obock"
+    },
+    "code": {
+      "id": "DJ0115",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.173",
+      "lon": "43.114"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

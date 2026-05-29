@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DJ0411",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Djiboutii",
+      "en": "Djiboutii",
+      "slug": "djiboutii"
+    },
+    "code": {
+      "id": "DJ0411",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ04",
+      "level": 1,
+      "name": {
+        "local": "مدينة جيبوتي",
+        "en": "Djiboutii",
+        "slug": "djiboutii"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ04",
+        "level": 1,
+        "name": {
+          "local": "مدينة جيبوتي",
+          "en": "Djiboutii",
+          "slug": "djiboutii"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.493",
+      "lon": "43.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

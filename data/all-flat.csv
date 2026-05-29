@@ -1,0 +1,7 @@
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.region,children_count.district,zip_codes,geo.lat,geo.lon
+DJ01,1,إقليم,Region,إقليم أوبوخ,Obock,obock,DJ01,,,,,,5,,12.273,43.046
+DJ02,1,إقليم,Region,إقليم تاجورة‎,Tadjoura,tadjoura,DJ02,,,,,,6,,12.035,42.53
+DJ03,1,إقليم,Region,إقليم دخيل,Dikhil,dikhil,DJ03,,,,,,4,,11.405,42.228
+DJ04,1,إقليم,Region,مدينة جيبوتي,Djiboutii,djiboutii,DJ04,,,,,,1,,11.565,43.037
+DJ05,1,إقليم,Region,إقليم على صبيح,Ali Sabieh,ali-sabieh,DJ05,,,,,,3,,11.228,42.898
+DJ06,1,إقليم,Region,إقليم عرتا,Arta,arta,DJ06,,,,,,1,,11.46,42.803

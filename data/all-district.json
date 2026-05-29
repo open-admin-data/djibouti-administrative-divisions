@@ -1,0 +1,902 @@
+[
+  {
+    "id": "DJ0111",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Adailou",
+      "en": "Adailou",
+      "slug": "adailou"
+    },
+    "code": {
+      "id": "DJ0111",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0112",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dadda'to",
+      "en": "Dadda'to",
+      "slug": "daddato"
+    },
+    "code": {
+      "id": "DJ0112",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0113",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khôr 'Angar",
+      "en": "Khôr 'Angar",
+      "slug": "khr-angar"
+    },
+    "code": {
+      "id": "DJ0113",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0114",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moulhoule",
+      "en": "Moulhoule",
+      "slug": "moulhoule"
+    },
+    "code": {
+      "id": "DJ0114",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.273",
+      "lon": "43.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0115",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obock",
+      "en": "Obock",
+      "slug": "obock"
+    },
+    "code": {
+      "id": "DJ0115",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ01",
+      "level": 1,
+      "name": {
+        "local": "إقليم أوبوخ",
+        "en": "Obock",
+        "slug": "obock"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ01",
+        "level": 1,
+        "name": {
+          "local": "إقليم أوبوخ",
+          "en": "Obock",
+          "slug": "obock"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.173",
+      "lon": "43.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0211",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balho",
+      "en": "Balho",
+      "slug": "balho"
+    },
+    "code": {
+      "id": "DJ0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.898",
+      "lon": "42.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0212",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dorra",
+      "en": "Dorra",
+      "slug": "dorra"
+    },
+    "code": {
+      "id": "DJ0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.202",
+      "lon": "42.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0213",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lac 'Assal",
+      "en": "Lac 'Assal",
+      "slug": "lac-assal"
+    },
+    "code": {
+      "id": "DJ0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.035",
+      "lon": "42.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0214",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mousa Ali",
+      "en": "Mousa Ali",
+      "slug": "mousa-ali"
+    },
+    "code": {
+      "id": "DJ0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.035",
+      "lon": "42.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0215",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Randa",
+      "en": "Randa",
+      "slug": "randa"
+    },
+    "code": {
+      "id": "DJ0215",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.023",
+      "lon": "42.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0216",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tadjoura",
+      "en": "Tadjoura",
+      "slug": "tadjoura"
+    },
+    "code": {
+      "id": "DJ0216",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ02",
+      "level": 1,
+      "name": {
+        "local": "إقليم تاجورة‎",
+        "en": "Tadjoura",
+        "slug": "tadjoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ02",
+        "level": 1,
+        "name": {
+          "local": "إقليم تاجورة‎",
+          "en": "Tadjoura",
+          "slug": "tadjoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.778",
+      "lon": "42.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0311",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "As Eyla",
+      "en": "As Eyla",
+      "slug": "as-eyla"
+    },
+    "code": {
+      "id": "DJ0311",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.095",
+      "lon": "42.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0312",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dikhil",
+      "en": "Dikhil",
+      "slug": "dikhil"
+    },
+    "code": {
+      "id": "DJ0312",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0313",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Galafi",
+      "en": "Galafi",
+      "slug": "galafi"
+    },
+    "code": {
+      "id": "DJ0313",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0314",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yuboki",
+      "en": "Yuboki",
+      "slug": "yuboki"
+    },
+    "code": {
+      "id": "DJ0314",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0411",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Djiboutii",
+      "en": "Djiboutii",
+      "slug": "djiboutii"
+    },
+    "code": {
+      "id": "DJ0411",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ04",
+      "level": 1,
+      "name": {
+        "local": "مدينة جيبوتي",
+        "en": "Djiboutii",
+        "slug": "djiboutii"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ04",
+        "level": 1,
+        "name": {
+          "local": "مدينة جيبوتي",
+          "en": "Djiboutii",
+          "slug": "djiboutii"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.493",
+      "lon": "43.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0511",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ali Adde",
+      "en": "Ali Adde",
+      "slug": "ali-adde"
+    },
+    "code": {
+      "id": "DJ0511",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ05",
+      "level": 1,
+      "name": {
+        "local": "إقليم على صبيح",
+        "en": "Ali Sabieh",
+        "slug": "ali-sabieh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ05",
+        "level": 1,
+        "name": {
+          "local": "إقليم على صبيح",
+          "en": "Ali Sabieh",
+          "slug": "ali-sabieh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.234",
+      "lon": "42.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0512",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ali Sabieh",
+      "en": "Ali Sabieh",
+      "slug": "ali-sabieh"
+    },
+    "code": {
+      "id": "DJ0512",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ05",
+      "level": 1,
+      "name": {
+        "local": "إقليم على صبيح",
+        "en": "Ali Sabieh",
+        "slug": "ali-sabieh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ05",
+        "level": 1,
+        "name": {
+          "local": "إقليم على صبيح",
+          "en": "Ali Sabieh",
+          "slug": "ali-sabieh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.234",
+      "lon": "42.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0513",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Holhol",
+      "en": "Holhol",
+      "slug": "holhol"
+    },
+    "code": {
+      "id": "DJ0513",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ05",
+      "level": 1,
+      "name": {
+        "local": "إقليم على صبيح",
+        "en": "Ali Sabieh",
+        "slug": "ali-sabieh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ05",
+        "level": 1,
+        "name": {
+          "local": "إقليم على صبيح",
+          "en": "Ali Sabieh",
+          "slug": "ali-sabieh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.228",
+      "lon": "42.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0611",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arta",
+      "en": "Arta",
+      "slug": "arta"
+    },
+    "code": {
+      "id": "DJ0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ06",
+      "level": 1,
+      "name": {
+        "local": "إقليم عرتا",
+        "en": "Arta",
+        "slug": "arta"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ06",
+        "level": 1,
+        "name": {
+          "local": "إقليم عرتا",
+          "en": "Arta",
+          "slug": "arta"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.46",
+      "lon": "42.803"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

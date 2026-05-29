@@ -1,0 +1,45 @@
+{
+  "id": "DJ0314",
+  "level": 2,
+  "level_name": {
+    "local": "مديرية",
+    "en": "District"
+  },
+  "name": {
+    "local": "Yuboki",
+    "en": "Yuboki",
+    "slug": "yuboki"
+  },
+  "code": {
+    "id": "DJ0314",
+    "iso": null
+  },
+  "parent": {
+    "id": "DJ03",
+    "level": 1,
+    "name": {
+      "local": "إقليم دخيل",
+      "en": "Dikhil",
+      "slug": "dikhil"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.405",
+    "lon": "42.228"
+  },
+  "metadata": {},
+  "source": {}
+}

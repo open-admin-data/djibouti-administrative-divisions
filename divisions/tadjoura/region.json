@@ -1,0 +1,29 @@
+{
+  "id": "DJ02",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "إقليم تاجورة‎",
+    "en": "Tadjoura",
+    "slug": "tadjoura"
+  },
+  "code": {
+    "id": "DJ02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.035",
+    "lon": "42.53"
+  },
+  "metadata": {},
+  "source": {}
+}

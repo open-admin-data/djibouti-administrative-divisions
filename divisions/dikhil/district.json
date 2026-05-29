@@ -1,0 +1,182 @@
+[
+  {
+    "id": "DJ0311",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "As Eyla",
+      "en": "As Eyla",
+      "slug": "as-eyla"
+    },
+    "code": {
+      "id": "DJ0311",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.095",
+      "lon": "42.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0312",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dikhil",
+      "en": "Dikhil",
+      "slug": "dikhil"
+    },
+    "code": {
+      "id": "DJ0312",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0313",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Galafi",
+      "en": "Galafi",
+      "slug": "galafi"
+    },
+    "code": {
+      "id": "DJ0313",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "DJ0314",
+    "level": 2,
+    "level_name": {
+      "local": "مديرية",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yuboki",
+      "en": "Yuboki",
+      "slug": "yuboki"
+    },
+    "code": {
+      "id": "DJ0314",
+      "iso": null
+    },
+    "parent": {
+      "id": "DJ03",
+      "level": 1,
+      "name": {
+        "local": "إقليم دخيل",
+        "en": "Dikhil",
+        "slug": "dikhil"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "DJ03",
+        "level": 1,
+        "name": {
+          "local": "إقليم دخيل",
+          "en": "Dikhil",
+          "slug": "dikhil"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.405",
+      "lon": "42.228"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

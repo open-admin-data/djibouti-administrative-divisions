@@ -11,7 +11,7 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-05-29 |
+| Last Updated | 2026-06-01 |
 | Website | [openadmindata.org/dj](https://openadmindata.org/dj/) |
 | API | [openadmindata.org/api/dj](https://openadmindata.org/api/dj/) |
 

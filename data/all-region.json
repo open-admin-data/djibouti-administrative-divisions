@@ -26,7 +26,11 @@
       "lon": "43.046"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/obock/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   },
   {
     "id": "DJ02",
@@ -55,7 +59,11 @@
       "lon": "42.53"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/tadjoura/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   },
   {
     "id": "DJ03",
@@ -84,7 +92,11 @@
       "lon": "42.228"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/dikhil/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   },
   {
     "id": "DJ04",
@@ -113,7 +125,11 @@
       "lon": "43.037"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/djiboutii/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   },
   {
     "id": "DJ05",
@@ -142,7 +158,11 @@
       "lon": "42.898"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/ali-sabieh/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   },
   {
     "id": "DJ06",
@@ -171,6 +191,10 @@
       "lon": "42.803"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/dj/regions/arta/",
+      "api": "https://openadmindata.org/api/dj/"
+    }
   }
 ]

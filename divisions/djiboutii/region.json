@@ -25,5 +25,9 @@
     "lon": "43.037"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/dj/regions/djiboutii/",
+    "api": "https://openadmindata.org/api/dj/"
+  }
 }

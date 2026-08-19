@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-06-01 |
+| Last Updated | 2026-08-19 |
 | Website | [openadmindata.org/dj](https://openadmindata.org/dj/) |
 | API | [openadmindata.org/api/dj](https://openadmindata.org/api/dj/) |
+| National Anthem | [🎵 Listen & Download Djibouti National Anthem MP3](https://onlygames.me/national-anthems/dj/) |
 
 ## Browse by Region
 

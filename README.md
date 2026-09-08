@@ -11,11 +11,12 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/dj](https://openadmindata.org/dj/) |
 | API | [openadmindata.org/api/dj](https://openadmindata.org/api/dj/) |
 | Flag | [PNG](https://onlygames.me/flags-png/dj/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download Djibouti National Anthem MP3](https://onlygames.me/national-anthems/dj/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/dji) · [Population](https://nationdata.org/population/country/dji) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by Region
 
